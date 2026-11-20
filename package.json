@@ -24,7 +24,8 @@
     "fmt": "prettier --write --log-level=warn .",
     "check": "bun run fmt && bun run lint --fix && bun run typecheck",
     "fmt:check": "prettier --check .",
-    "ci": "bun run fmt:check && bun run lint && bun run typecheck && bun test"
+    "ci": "bun run fmt:check && bun run lint && bun run typecheck && bun test",
+    "tags": "bun scripts/tag-release.ts"
   },
   "peerDependencies": {
     "@n6k.io/db": "*",
