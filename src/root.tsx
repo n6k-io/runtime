@@ -29,7 +29,11 @@ export function Root({
   );
   return (
     <QueryProvider>
-      <DuckDBProvider connect={duckdb.connect} metadataFns={duckdb.metadataFns}>
+      <DuckDBProvider
+        connect={duckdb.connect}
+        metadataFns={duckdb.metadataFns}
+        deferUntilHydrated
+      >
         <PageSocket duckdb={duckdb} slug={slug} attach={attach}>
           <DuckDBConnectionGuard>{children}</DuckDBConnectionGuard>
           <ConnectionLost duckdb={duckdb} />

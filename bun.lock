@@ -8,7 +8,7 @@
         "@duckdb/duckdb-wasm": "1.33.1-dev114.0",
         "@eslint/js": "^10.0.1",
         "@n6k.io/db": "^0.14.0",
-        "@n6k.io/ui": "0.12.0",
+        "@n6k.io/ui": "0.12.5",
         "@types/bun": "latest",
         "@types/react": "^19.2.0",
         "eslint": "^10.4.1",
@@ -211,7 +211,7 @@
 
     "@n6k.io/db": ["@n6k.io/db@0.14.0", "", { "dependencies": { "@msgpack/msgpack": "^3.1.2", "nanoid": "^6.0.2" }, "peerDependencies": { "@duckdb/duckdb-wasm": "1.33.1-dev114.0", "@duckdb/node-api": "2.0.0-r.1", "apache-arrow": "*" }, "optionalPeers": ["@duckdb/node-api"] }, "sha512-UhLZFLeLDY8OSlrSS6CGsLMs9XGNYkNU9t2vURdCiwsY+RaYuzf3lo4IcEm8gQmTqyc6/uWehO8D9zslHoX0DA=="],
 
-    "@n6k.io/ui": ["@n6k.io/ui@0.12.0", "", { "dependencies": { "@base-ui/react": "^1.6.0", "@codemirror/autocomplete": "^6.20.3", "@codemirror/commands": "^6.10.4", "@codemirror/lang-sql": "^6.10.0", "@codemirror/language": "^6.12.4", "@codemirror/state": "^6.7.1", "@codemirror/view": "^6.43.6", "@fontsource-variable/geist": "^5.2.9", "@lezer/highlight": "^1.2.3", "@radix-ui/react-checkbox": "^1.3.7", "@radix-ui/react-label": "^2.1.11", "@tanstack/react-table": "^8.21.3", "@tanstack/react-virtual": "^3.14.6", "@types/d3-format": "^3.0.4", "@types/react": "^19.2.17", "@types/react-dom": "^19.2.3", "@uiw/react-codemirror": "^4.25.11", "apache-arrow": "^21.1.0", "class-variance-authority": "^0.7.1", "clsx": "^2.1.1", "cmdk": "^1.1.1", "d3-format": "^3.1.2", "date-fns": "^4.4.0", "lucide-react": "^1.24.0", "react-day-picker": "^10.0.2", "recharts": "3.8.1", "tailwind-merge": "^3.6.0", "vega-embed": "^7.1.0" }, "peerDependencies": { "@tanstack/react-query": "^5.101.0", "esbuild": "^0.27.3", "radix-ui": "^1.4.3", "react": "^19.2.4", "react-dom": "^19.2.4" } }, "sha512-KCmA9XN/xq43QAJmunVZ466kqy2sYjP1RAgui+0OuP3fhdlICAbjI5ac5ICQAL5QABDgm0UT+QFPwuNUcQrMLA=="],
+    "@n6k.io/ui": ["@n6k.io/ui@0.12.5", "", { "dependencies": { "@base-ui/react": "^1.6.0", "@codemirror/autocomplete": "^6.20.3", "@codemirror/commands": "^6.10.4", "@codemirror/lang-sql": "^6.10.0", "@codemirror/language": "^6.12.4", "@codemirror/state": "^6.7.1", "@codemirror/view": "^6.43.6", "@fontsource-variable/geist": "^5.2.9", "@lezer/highlight": "^1.2.3", "@radix-ui/react-checkbox": "^1.3.7", "@radix-ui/react-label": "^2.1.11", "@tanstack/react-table": "^8.21.3", "@tanstack/react-virtual": "^3.14.6", "@types/d3-format": "^3.0.4", "@types/react": "^19.2.17", "@types/react-dom": "^19.2.3", "@uiw/react-codemirror": "^4.25.11", "apache-arrow": "^21.1.0", "class-variance-authority": "^0.7.1", "clsx": "^2.1.1", "cmdk": "^1.1.1", "d3-format": "^3.1.2", "date-fns": "^4.4.0", "lucide-react": "^1.24.0", "react-day-picker": "^10.0.2", "recharts": "3.8.1", "tailwind-merge": "^3.6.0", "vega-embed": "^7.1.0" }, "peerDependencies": { "@tanstack/react-query": "^5.101.0", "esbuild": "^0.27.3", "radix-ui": "^1.4.3", "react": "^19.2.4", "react-dom": "^19.2.4" } }, "sha512-Xn7PkWLRG06xjfQs9V2tnzELkL2l/SewPVXKtDBIb39f+fblejhK0dpuOvnoCN55GEh34rqMNP9GaGyTW26vJw=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.161.0", "", {}, "sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg=="],
 
